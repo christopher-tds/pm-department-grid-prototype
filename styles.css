@@ -327,7 +327,8 @@ a { color: inherit; }
   background: var(--card);
   overflow: hidden;
 }
-.card__media img { display: block; width: 100%; height: 100%; object-fit: cover; }
+/* Shots that aren't 4:5 (legacy squares) fit the full width and center in the frame, never cropped or stretched. */
+.card__media img { display: block; width: 100%; height: 100%; object-fit: contain; }
 .card__media img.is-flat { mix-blend-mode: multiply; } /* PM-6: white flat lays sit on #F3F3F3 */
 .card.is-sold-out .card__media img { opacity: 0.5; }
 

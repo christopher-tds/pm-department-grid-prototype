@@ -620,10 +620,11 @@ html.rack-off .rack-wait { opacity: 1; }
 
 /* ---------- Breadcrumb: its own row closing the page, above the footer (same pattern as the Glade PLP) ---------- */
 .crumbs {
+  --rule: color-mix(in srgb, var(--border) 45%, var(--white)); /* PM-2 border, lightened: about #E0E1E3 */
   margin: 32px 0 120px; /* 32 + the 48px under the products = 80px above; the site footer would follow the row */
   padding: 16px var(--pad);
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
 }
 .crumbs ol { display: flex; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; line-height: 24px; color: var(--text-2); }
 .crumbs li + li::before { content: "/"; content: "/" / ""; margin: 0 8px; }

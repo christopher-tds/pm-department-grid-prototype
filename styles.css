@@ -618,6 +618,19 @@ html.rack-off .rack-wait { opacity: 1; }
   .rack-wait { opacity: 1; }
 }
 
+/* ---------- Breadcrumb: its own row closing the page, above the footer (same pattern as the Glade PLP) ---------- */
+.crumbs {
+  margin: 32px 0 120px; /* 32 + the 48px under the products = 80px above; the site footer would follow the row */
+  padding: 16px var(--pad);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.crumbs ol { display: flex; flex-wrap: wrap; margin: 0; padding: 0; list-style: none; line-height: 24px; color: var(--text-2); }
+.crumbs li + li::before { content: "/"; content: "/" / ""; margin: 0 8px; }
+.crumbs a { display: inline-block; text-decoration: none; }
+.crumbs a:hover { text-decoration: underline; text-underline-position: from-font; }
+.crumbs [aria-current] { color: var(--ink); font-weight: 500; }
+
 /* ---------- Review tool: viewport switcher (not part of the design) ---------- */
 
 .vp-panel {

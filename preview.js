@@ -7,7 +7,7 @@
   const DEVICES = {
     desktop: { label: "Desktop" },
     tablet: { label: "Tablet", w: 820, h: 1180 },
-    mobile: { label: "Mobile", w: 393, h: 852 },
+    mobile: { label: "Mobile", w: 360, h: 800 },
   };
   const KEY = "pm-dept-viewport";
   let current = "desktop";
@@ -50,7 +50,7 @@
     if (!frame.src.endsWith(src)) frame.src = src;
   }
 
-  // Center on whole pixels: a half-pixel offset (e.g. a 393px frame in a 1440px window) lets a 1px
+  // Center on whole pixels: a half-pixel offset (e.g. a 360px frame in a 1441px window) lets a 1px
   // sliver of the canvas show at the frame's edges.
   function place() {
     const d = DEVICES[current];

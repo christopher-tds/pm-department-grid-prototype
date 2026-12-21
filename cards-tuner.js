@@ -3,7 +3,7 @@
    Values save to localStorage and apply to this page and to the Tablet / Mobile preview frames. */
 (() => {
   const KEY = "pm-dept-cards";
-  const VIEWS = [["d", "Desktop", 1440], ["t", "Tablet", 820], ["m", "Mobile", 393]];
+  const VIEWS = [["d", "Desktop", 1440], ["t", "Tablet", 820], ["m", "Mobile", 360]];
   const DEFAULTS = {
     d: { per: 3.25, ratio: 1.25, gap: 12, inset: 16 },
     t: { per: 3.5, ratio: 1.25, gap: 12, inset: 12 },

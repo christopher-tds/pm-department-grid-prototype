@@ -30,7 +30,7 @@ Live at https://christopher-tds.github.io/pm-department-grid-prototype/ (GitHub 
   with a 1px bar right under the photo.
 - **Rack focus + fade up:** tiles resolve into focus as they scroll in, and again for each new set of
   results. Off with reduced motion.
-- **Review tools:** viewport switcher (Desktop / Tablet 820 × 1180 / Mobile 393 × 852), the
+- **Review tools:** viewport switcher (Desktop / Tablet 820 × 1180 / Mobile 360 × 800), the
   transitions tuner and the temporary **Cards** panel for the carousel card sizes. `?clean=1` hides
   them.
 

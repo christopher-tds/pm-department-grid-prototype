@@ -621,7 +621,7 @@ html.rack-off .rack-wait { opacity: 1; }
 /* ---------- Breadcrumb: its own row closing the page, above the footer (same pattern as the Glade PLP) ---------- */
 .crumbs {
   --rule: color-mix(in srgb, var(--border) 45%, var(--white)); /* PM-2 border, lightened: about #E0E1E3 */
-  margin: 32px 0 120px; /* 32 + the 48px under the products = 80px above; the site footer would follow the row */
+  margin: 32px 0 0; /* 32 + the 48px under the products = 80px above */
   padding: 16px var(--pad);
   border-top: 1px solid var(--rule);
   border-bottom: 1px solid var(--rule);
@@ -631,6 +631,9 @@ html.rack-off .rack-wait { opacity: 1; }
 .crumbs a { display: inline-block; text-decoration: none; }
 .crumbs a:hover { text-decoration: underline; text-underline-position: from-font; }
 .crumbs [aria-current] { color: var(--ink); font-weight: 500; }
+
+/* Stand-in for the site footer, flush under the breadcrumb */
+.footer-block { height: 400px; background: var(--ink); }
 
 /* ---------- Review tool: viewport switcher (not part of the design) ---------- */
 
